@@ -1,0 +1,138 @@
+.contact {
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    background-color: var(--color-navy);
+    color: var(--color-white);
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.title {
+    color: var(--color-white);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: var(--color-gold);
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.section {
+    padding: 5rem 0;
+    background-color: var(--color-light-grey);
+}
+
+.contactWrapper {
+    display: flex;
+    gap: 3rem;
+    background-color: var(--color-white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.infoSide {
+    flex: 1;
+    background-color: var(--color-navy);
+    padding: 3rem;
+    color: var(--color-white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.heading {
+    color: var(--color-white);
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+.text {
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 3rem;
+    line-height: 1.6;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.linkItem h3 {
+    color: var(--color-gold);
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.linkItem p {
+    margin-bottom: 0.5rem;
+}
+
+.linkItem a {
+    color: var(--color-white);
+    text-decoration: underline;
+}
+
+.formSide {
+    flex: 1.5;
+    padding: 3rem;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.formGroup label {
+    font-weight: 500;
+    color: var(--color-navy);
+}
+
+.formGroup input,
+.formGroup textarea {
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+    outline: none;
+    border-color: var(--color-gold);
+}
+
+@media (max-width: 768px) {
+    .contactWrapper {
+        flex-direction: column;
+    }
+
+    .infoSide {
+        padding: 2rem;
+    }
+
+    .formSide {
+        padding: 2rem;
+    }
+}

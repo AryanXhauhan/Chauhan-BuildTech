@@ -1,0 +1,99 @@
+.about {
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    background-color: var(--color-navy);
+    color: var(--color-white);
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.title {
+    color: var(--color-white);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: var(--color-gold);
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.section {
+    padding: 5rem 0;
+    background-color: var(--color-white);
+}
+
+.sectionAlt {
+    padding: 5rem 0;
+    background-color: var(--color-light-grey);
+}
+
+.heading {
+    color: var(--color-navy);
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.contentBlock {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--color-dark-grey);
+}
+
+.visionBlock {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    border: 1px solid var(--color-gold);
+    padding: 2rem;
+    background-color: var(--color-white);
+    border-radius: 8px;
+}
+
+.visionText {
+    font-size: 1.25rem;
+    font-style: italic;
+    color: var(--color-navy);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: var(--color-light-grey);
+    padding: 2rem;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.cardTitle {
+    color: var(--color-navy);
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--color-gold);
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
